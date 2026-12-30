@@ -1,0 +1,1 @@
+EFI64-DOS perl binary package. Setup verifies f00 against system/packages.json. [Source, licenses and build instructions](https://github.com/EFI64-DOS/gnu/tree/48ae06867aa4a5c1004c3ef87ca1a4664b3b515b).
