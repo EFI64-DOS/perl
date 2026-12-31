@@ -9,7 +9,7 @@ list(REMOVE_ITEM sources "${src}/miniperlmain.c" "${src}/generate_uudmap.c" "${s
 add_executable(PERL.EXE ${sources} ../gnu/gnulib/src/passwd.c compat.c "${gen}/posix.c" "${gen}/reopen.c" ../gnu/gnulib/src/pipes.c)
 target_compile_options(PERL.EXE PRIVATE "-ffile-prefix-map=${EFI64DOS_WORKSPACE}=/src" -Os -fwrapv -fno-strict-aliasing -U_MSC_VER)
 target_compile_definitions(PERL.EXE PRIVATE _GNU_SOURCE PERL_CORE EDOS_DIR_DOT_ENTRIES NO_ENV_ARRAY_IN_MAIN)
-target_include_directories(PERL.EXE PRIVATE "${gen}" "${src}")
+target_include_directories(PERL.EXE PRIVATE "${gen}" "${src}" ../gnu/gnulib/src)
 target_link_libraries(PERL.EXE PRIVATE EFI64DOS::runtime)
 target_link_options(PERL.EXE PRIVATE --stack 4194304)
 add_dependencies(PERL.EXE host-tcc)
